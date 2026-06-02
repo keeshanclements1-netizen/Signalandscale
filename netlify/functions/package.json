@@ -1,0 +1,11 @@
+{
+  "name": "etsy-seller-blueprint-functions",
+  "version": "1.0.0",
+  "description": "Netlify Functions for Etsy Seller Blueprint sales funnel",
+  "main": "none",
+  "private": true,
+  "dependencies": {
+    "stripe": "^14.0.0",
+    "@sendgrid/mail": "^8.0.0"
+  }
+}

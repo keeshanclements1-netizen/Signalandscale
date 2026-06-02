@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Your Etsy Seller Blueprint — Download | Etsy Seller Blueprint</title>
+  <meta name="robots" content="noindex, nofollow" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="/assets/css/style.css" />
+</head>
+<body>
+
+  <!-- Header -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="/" class="logo">
+        <span class="logo-icon">S&S</span>
+        Signal & Scale
+      </a>
+    </div>
+  </header>
+
+  <!-- Thank You -->
+  <section class="thank-you">
+    <div class="container">
+      <div class="check-icon">✓</div>
+      <h1>Your Blackbook is on Its Way! 🎉</h1>
+      <p>
+        Thank you for your purchase! We've sent your download link to your email inbox. 
+        If you don't see it in 5 minutes, check your spam folder.
+      </p>
+
+      <div class="steps">
+        <li>
+          <span class="step-num">1</span>
+          <span><strong>Check your email</strong> — Look for an email from us with the subject "Your AI Brand Blackbook Download"</span>
+        </li>
+        <li>
+          <span class="step-num">2</span>
+          <span><strong>Download your guide</strong> — Click the link in the email to download your PDF instantly</span>
+        </li>
+        <li>
+          <span class="step-num">3</span>
+          <span><strong>Start building</strong> — Follow Section 1 to set up your brand-building system in under an hour</span>
+        </li>
+        <li>
+          <span class="step-num">4</span>
+          <span><strong>Join our community</strong> — Connect with other brand builders for support and feedback</span>
+        </li>
+      </div>
+
+      <a href="/" class="btn btn-secondary btn-lg">Join Our Private Community →</a>
+
+      <p style="margin-top: 32px; font-size: 0.875rem; color: var(--color-text-light);">
+        In the meantime, check out our blog for additional brand-building resources.
+      </p>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-links">
+        <a href="/">Home</a>
+        <a href="/sales.html">The Blackbook</a>
+        <a href="#support">Support</a>
+      </div>
+      <p>&copy; 2026 Signal & Scale. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script>
+    // Track purchase completion
+    if (typeof gtag !== 'undefined') {
+      gtag('event', 'purchase', {
+        transaction_id: new URLSearchParams(window.location.search).get('session_id'),
+        value: 27.00,
+        currency: 'USD'
+      });
+    }
+    if (typeof window.plausible !== 'undefined') {
+      window.plausible('purchase');
+    }
+  </script>
+</body>
+</html>
