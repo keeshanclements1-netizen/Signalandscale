@@ -1,4 +1,3 @@
 User-agent: *
 Allow: /
-
-Sitemap: https://signalandscale.com/sitemap.xml
+Sitemap: https://etsysellerblueprint.com/sitemap.xml

@@ -3,85 +3,75 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Your Etsy Seller Blueprint — Download | Etsy Seller Blueprint</title>
+  <title>Your Blueprint is Ready — Download | Etsy Seller Blueprint</title>
   <meta name="robots" content="noindex, nofollow" />
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="/assets/css/style.css" />
+  <script>window.plausible = window.plausible || function(){(window.plausible.q = window.plausible.q || []).push(arguments)};</script>
 </head>
 <body>
 
-  <!-- Header -->
   <header class="site-header">
     <div class="container header-inner">
       <a href="/" class="logo">
-        <span class="logo-icon">S&S</span>
-        Signal & Scale
+        <span class="logo-icon">ES</span>
+        Etsy Seller Blueprint
       </a>
     </div>
   </header>
 
-  <!-- Thank You -->
-  <section class="thank-you">
+  <section class="thank-you-page">
     <div class="container">
       <div class="check-icon">✓</div>
-      <h1>Your Blackbook is on Its Way! 🎉</h1>
+      <h1>Your Blueprint is on Its Way! 🎉</h1>
       <p>
-        Thank you for your purchase! We've sent your download link to your email inbox. 
+        Thank you for your purchase! We've sent your download links to your email inbox. 
         If you don't see it in 5 minutes, check your spam folder.
       </p>
 
-      <div class="steps">
-        <li>
+      <div class="steps-list">
+        <div class="step-item">
           <span class="step-num">1</span>
-          <span><strong>Check your email</strong> — Look for an email from us with the subject "Your AI Brand Blackbook Download"</span>
-        </li>
-        <li>
+          <span><strong>Check your email</strong> — Look for an email from us with the subject "Your Etsy Seller Blueprint Download"</span>
+        </div>
+        <div class="step-item">
           <span class="step-num">2</span>
-          <span><strong>Download your guide</strong> — Click the link in the email to download your PDF instantly</span>
-        </li>
-        <li>
+          <span><strong>Download your guides</strong> — Click the links in the email to download your PDFs instantly</span>
+        </div>
+        <div class="step-item">
           <span class="step-num">3</span>
-          <span><strong>Start building</strong> — Follow Section 1 to set up your brand-building system in under an hour</span>
-        </li>
-        <li>
+          <span><strong>Start building your shop</strong> — Follow Module 1 to set up your professional store in under an hour</span>
+        </div>
+        <div class="step-item">
           <span class="step-num">4</span>
-          <span><strong>Join our community</strong> — Connect with other brand builders for support and feedback</span>
-        </li>
+          <span><strong>Join our community</strong> — Connect with other Etsy sellers for support and feedback</span>
+        </div>
       </div>
 
-      <a href="/" class="btn btn-secondary btn-lg">Join Our Private Community →</a>
+      <a href="#" class="btn btn-secondary btn-lg">Join Our Private Facebook Group →</a>
 
-      <p style="margin-top: 32px; font-size: 0.875rem; color: var(--color-text-light);">
-        In the meantime, check out our blog for additional brand-building resources.
+      <p style="margin-top:36px;font-size:0.875rem;color:var(--color-text-light);">
+        In the meantime, <a href="https://help.etsy.com" target="_blank" rel="noopener">check out Etsy's Seller Handbook</a> 
+        for additional resources.
       </p>
     </div>
   </section>
 
-  <!-- Footer -->
   <footer class="site-footer">
-    <div class="container">
+    <div class="container footer-inner">
       <div class="footer-links">
         <a href="/">Home</a>
-        <a href="/sales.html">The Blackbook</a>
-        <a href="#support">Support</a>
+        <a href="/blueprint">The Blueprint</a>
+        <a href="#">Support</a>
       </div>
-      <p>&copy; 2026 Signal & Scale. All rights reserved.</p>
+      <p class="footer-copy">&copy; 2026 Etsy Seller Blueprint. All rights reserved.</p>
     </div>
   </footer>
 
+  <script src="/assets/js/main.js"></script>
   <script>
-    // Track purchase completion
-    if (typeof gtag !== 'undefined') {
-      gtag('event', 'purchase', {
-        transaction_id: new URLSearchParams(window.location.search).get('session_id'),
-        value: 27.00,
-        currency: 'USD'
-      });
-    }
-    if (typeof window.plausible !== 'undefined') {
-      window.plausible('purchase');
+    // Track purchase
+    if (typeof plausible !== 'undefined') {
+      plausible('purchase');
     }
   </script>
 </body>
