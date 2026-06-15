@@ -1,5 +1,3 @@
-# Etsy Seller Blueprint - Netlify Configuration
-
 [build]
   functions = "netlify/functions"
   publish = "."
@@ -10,9 +8,9 @@
   status = 200
 
 [[redirects]]
-  from = "/checkout"
+  from = "/blueprint"
   to = "/sales.html"
-  status = 301
+  status = 200
 
 [[redirects]]
   from = "/free-checklist"
@@ -20,11 +18,15 @@
   status = 301
 
 [[redirects]]
-  from = "/blueprint"
-  to = "/sales.html"
-  status = 301
+  from = "/thank-you"
+  to = "/thank-you.html"
+  status = 200
 
-# Security headers
+[[redirects]]
+  from = "/thank-you-optin"
+  to = "/thank-you-optin.html"
+  status = 200
+
 [[headers]]
   for = "/*"
   [headers.values]
@@ -32,18 +34,11 @@
     X-Content-Type-Options = "nosniff"
     Referrer-Policy = "strict-origin-when-cross-origin"
 
-# Cache static assets forever
 [[headers]]
   for = "/assets/*"
   [headers.values]
     Cache-Control = "public, max-age=31536000, immutable"
 
-[[headers]]
-  for = "/assets/images/*"
-  [headers.values]
-    Cache-Control = "public, max-age=31536000, immutable"
-
-# Serve PDFs as downloads
 [[headers]]
   for = "/pdfs/*"
   [headers.values]
